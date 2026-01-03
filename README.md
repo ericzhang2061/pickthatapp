@@ -343,25 +343,5 @@ The available colours are: `black`, `red`, `green`, `yellow`, `blue`, `magenta`,
 
 ---
 
-## Roadmap
-
-See [roadmap.md](https://github.com/smallhadroncollider/taskell/blob/develop/roadmap.md) for planned features
-
----
-
-## Contributing
-
-Please check the [roadmap.md](https://github.com/smallhadroncollider/taskell/blob/develop/roadmap.md) before adding any bugs/feature requests to Issues.
-
-Anyone is welcome to contribute to the project, but please read through [CONTRIBUTING.md](https://github.com/smallhadroncollider/taskell/blob/master/CONTRIBUTING.md) and make sure that you agree with the [Code of Conduct](https://github.com/smallhadroncollider/taskell/blob/master/CODE_OF_CONDUCT.md) before getting involved.
-
-### Core Contributors
-
-- Mark Wales ([@smallhadroncollider](https://github.com/smallhadroncollider))
-- Ali Ahmed ([@AliNisarAhmed](https://github.com/AliNisarAhmed))
-
----
-
-## Acknowledgements
 
 Built using [Brick](https://github.com/jtdaugherty/brick). Thanks to [Jonathan Daugherty](https://github.com/jtdaugherty) for answering all my questions and pointing me in the right direction. Also thanks to [Jack Leigh](https://github.com/leighman) and [Thom Wright](https://github.com/ThomWright) for helping me get started. Also thanks to [Katja Durrani](https://github.com/katjad) for submitting Taskell to [`homebrew-core`](https://github.com/Homebrew/homebrew-core).
